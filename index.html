@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="hu" class="scroll-smooth">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pintér Kitti Kíra's CV</title>
+	<script src="script.js"></script>
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-w-1280 overflow-x-auto">
+<nav class="sticky top-0 z-50 relative bg-indigo-400 after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-white/10">
+  <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <button type="button" onclick="toggleMenu()" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-none">
+            <svg id="menu-icon" class="block size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <svg id="close-icon" class="hidden size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start text-xs sm:text-sm">
+        <div class="hidden sm:ml-6 sm:block">
+          <div class="flex space-x-4">
+            <a href="#rolam" class="rounded-md bg-indigo-950/50 px-3 py-2 text-sm font-medium text-white">Rólam</a>
+            <a href="#tanulmanyaim" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Tanulmányaim</a>
+            <a href="#kepessegeim" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Képességeim</a>
+            <a href="#elerhetosegeim" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Elérhetőségeim</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden sm:hidden">
+  <div class="space-y-1 px-2 pt-2 pb-3 bg-indigo-400 sm:text-7xl">
+    <a href="#rolam" class="block rounded-md bg-indigo-950/50 px-3 py-2 text-base font-medium text-white">Rólam</a>
+    <a href="#tanulmanyaim" class="block rounded-md px-3 py-2 text-base font-medium text-gray-200 hover:bg-white/10">Tanulmányaim</a>
+    <a href="#kepessegeim" class="block rounded-md px-3 py-2 text-base font-medium text-gray-200 hover:bg-white/10">Képességek</a>
+    <a href="#elerhetosegeim" class="block rounded-md px-3 py-2 text-base font-medium text-gray-200 hover:bg-white/10">Elérhetőségeim</a>
+  </div>
+</div>
+</nav>
+
+
+	<main>
+    <div class="w-full min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-700 via-sky-600 to-violet-700 p-4">
+        <h1 class="text-3xl sm:text-8xl text-white font-bold text-center">
+            <span class="hover:text-indigo-950 transition-colors">Üdvözöllek</span> az önéletrajzom oldalán!
+        </h1>
+    </div>
+    <p class="bg-indigo-500 h-4"></p>
+
+    <div class="w-full bg-white dark:bg-slate-900 flex items-stretch">
+        
+        <div id="rolam" class="bg-[#5b5bd6] flex items-center justify-center p-4 [writing-mode:vertical-lr] rotate-180 uppercase font-bold tracking-widest text-white text-7xl tracking-wide">
+            Rólam
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center md:items-start p-8 gap-10 w-full">
+            
+            <div class="shrink-0">
+                <img src="images/kep_rolam.jpg" alt="Kép rólam" class="w-80 h-auto rounded-md shadow-xl border-2 border-indigo-500/20 text-black dark:text-white">
+            </div>
+
+            <div class="text-black dark:text-white">
+                <h2 class="text-2xl sm:text-7xl font-bold mb-6 hover:text-indigo-400 transition-colors cursor-default" id="greeting">Szia!</h2>
+                
+                <div class="text-xs sm:text-2xl space-y-4">
+                    <p class="leading-snug">
+                        <span class="text-indigo-400 font-bold">Pintér Kitti Kíra</span> vagyok, 
+                        <span class="text-indigo-400 font-bold">19</span> éves és nemrég sikeres szakmai vizsgát tettem 
+                        <span class="text-indigo-400 font-bold">szoftverfejlesztő- és tesztelő</span> szakból. 
+                        Jelenleg az egyetem irányába megyek tovább programtervezői/mérnöki szakra.
+                    </p>
+                    <p>
+                        A vizsgaremek készítése közben úgy éreztem, hogy az önálló továbbképzések mellett szeretnék munkatapasztalatot is szerezni, legyen az tanítás, szoftverfejlesztés vagy tesztelés.
+                    </p>
+                    <p>
+                        Leginkább a <span class="uppercase text-indigo-400 font-bold">frontend</span> világában érzem otthonosan magam, de a 
+                        <span class="uppercase text-indigo-400 font-bold">backend</span> részében is jól helyt tudok állni, ha szükséges.
+                    </p>
+                    <p class="text-indigo-400 font-bold text-4xl"> :)</p>
+                    <p class="text-black dark:text-white font-bold underline decoration-indigo-500 decoration-4">Hobbijaim:</p>
+                    <div class="grid grid-cols-3 gap-2 sm:gap-4">
+                    <div class="relative group h-20 sm:h-32 flex items-center justify-center overflow-hidden rounded-md border-4 border-dashed border-indigo-500 transition-all duration-300 hover:-translate-y-2">
+                    <div class="absolute inset-0 bg-[url('images/hades2.png')] bg-center bg-cover brightness-50 group-hover:brightness-100 transition-all"></div>
+                    <span class="relative z-10 bg-black/50 px-1 rounded text-[10px] sm:text-sm font-bold text-white uppercase tracking-widest pointer-events-none">
+                        Gaming
+                    </span>
+                    </div>
+
+                    <div class="relative group h-20 sm:h-32 flex items-center justify-center overflow-hidden rounded-md border-4 border-dashed border-indigo-500 transition-all duration-300 hover:-translate-y-2">
+                    <div class="absolute inset-0 bg-[url('images/drawing.png')] bg-top bg-cover brightness-50 group-hover:brightness-100 transition-all"></div>
+                    <span class="relative z-10 bg-black/50 px-1 rounded text-[10px] sm:text-sm font-bold text-white uppercase tracking-widest pointer-events-none">
+                        Rajzolás
+                    </span>
+                </div>
+
+                <div class="relative group h-20 sm:h-32 flex items-center justify-center overflow-hidden rounded-md border-4 border-dashed border-indigo-500 transition-all duration-300 hover:-translate-y-2">
+                <div class="absolute inset-0 bg-[url('images/book.png')] bg-center bg-cover brightness-50 group-hover:brightness-100 transition-all"></div>
+                <span class="relative z-10 bg-black/50 px-1 rounded text-[10px] sm:text-sm font-bold text-white uppercase tracking-widest pointer-events-none">
+                    Olvasás
+                </span>
+                </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="bg-indigo-500 h-4"></p>
+    <div class="bg-white dark:bg-slate-900 p-8"></div>
+    <p class="bg-indigo-500 h-4"></p>
+
+    <div class="flex md:flex-row-reverse w-full bg-zinc-950 overflow-hidden">
+    
+    <div id="tanulmanyaim" class="bg-[#5b5bd6] flex items-center justify-center p-4 md:w-32 [writing-mode:vertical-lr] md:rotate-0 rotate-180 uppercase font-bold tracking-widest text-white text-5xl md:text-7xl">
+        Tanulmányaim
+    </div>
+
+    <div class="max-w-6xl mx-auto p-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-stretch">
+        
+        <div class="group border border-indigo-500 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 hover:border-indigo-400 hover:shadow-indigo-900/20 transition-all duration-300 flex flex-col bg-white dark:bg-zinc-950">
+            <div class="p-6 flex-grow flex flex-col items-center text-center">
+                <div class="w-full overflow-hidden rounded-xl mb-6 shadow-inner bg-zinc-900">
+                    <img src="images/haller.png" alt="haller" class="w-full h-20 sm:h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <span class="text-indigo-400 font-bold tracking-[0.2em] mb-2 text-sm sm:text-3xl">2012-2021</span>
+                <h2 class="text-[10px] sm:text-xl font-bold mb-4 text-black dark:text-white">GYSZC Haller János Általános Iskola</h2>
+                
+                <p class="text-zinc-600 dark:text-zinc-400 text-sm leading-relaxed mb-6">
+                    Sikeresen megszerezve a 8 általános végzettséget. Emellett már ekkor is sok versenyen résztvettem (német, versmondó stb.). Ezentúl énekkaros is voltam, bár az éneklést annyira már nem próbálom. :)
+                </p>
+                
+                <div class="p-20"></div>
+            </div>
+
+            <div class="p-6 pt-0">
+                <a href="https://halleriskola.hu/" target="_blank" class="block w-full text-center py-3 rounded-xl bg-transparent border border-indigo-500/30 text-indigo-400 font-semibold hover:bg-indigo-500 hover:text-white transition-all duration-300">
+                    Az iskola weboldala
+                </a>
+            </div>
+        </div>
+
+        <div class="group border border-indigo-500 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 hover:border-indigo-400 hover:shadow-indigo-900/20 transition-all duration-300 flex flex-col bg-white dark:bg-zinc-950">
+            <div class="p-6 flex-grow flex flex-col items-center text-center">
+                <div class="w-full overflow-hidden rounded-xl mb-6 shadow-inner bg-zinc-900">
+                    <img src="images/bolyai.png" alt="bolyai" class="w-full h-20 sm:h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <span class="text-indigo-400 font-bold tracking-[0.2em] mb-2 text-sm sm:text-3xl">2021-2026</span>
+                <h2 class="text-[10px] sm:text-xl font-bold mb-4 text-black dark:text-white">GYSZC Bolyai János Technikum</h2>
+                
+                <p class="text-zinc-600 dark:text-zinc-400 text-sm leading-relaxed mb-6">
+                    Sikeresen megszerezve a szoftverfejlesztő- és tesztelő végzettséget, már csak a kiosztóra várok. Rengeteg szakmai versenyen vettem részt, mint például a Karácsony Kupa, emellett résztvettem Milánóban egy 3 hetes Erasmus szakmai továbbképzésen is.
+                </p>
+
+                <div class="flex-grow"></div>
+            </div>
+
+            <div class="p-6 pt-0">
+                <a href="https://gyor-bolyai.www.intezmeny.edir.hu/" target="_blank" class="block w-full text-center py-3 rounded-xl bg-transparent border border-indigo-500/30 text-indigo-400 font-semibold hover:bg-indigo-500 hover:text-white transition-all duration-300">
+                    Az iskola weboldala
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+    </div>
+</div>
+</div>
+
+    <p class="bg-indigo-500 h-4"></p>
+    <div class="bg-white dark:bg-slate-900 p-8"></div>
+    <p class="bg-indigo-500 h-4"></p>
+
+    <div class="w-full bg-white dark:bg-slate-900 flex items-stretch">
+        
+        <div id="kepessegeim" class="bg-[#5b5bd6] flex items-center justify-center p-4 [writing-mode:vertical-lr] rotate-180 uppercase font-bold tracking-widest text-white text-7xl tracking-wide">
+            Képességeim
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center md:items-start p-8 gap-10 w-full">
+
+            <div class="text-black dark:text-white pl-8">
+                <ul class="grid grid-cols-3 gap-8">
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/php.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">PHP</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/java.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">Java</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/sql.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">SQL</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/html.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span>HTML</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/css.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">CSS</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/javacsript.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span>Javascript</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/office.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">Microsoft Office</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/c++.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-center text-black dark:text-white">C++</span>
+                	</li>
+
+                	<li class="text-center font-bold hover:-translate-y-2 transition-all duration-300">
+                		<img src="images/python.png" class="w-full h-30 w-auto group-hover:scale-105 transition-transform duration-500">
+                		<span class="text-black dark:text-white">Python</span>
+                	</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <p class="bg-indigo-500 h-4"></p>
+
+    <footer class="w-full bg-indigo-400 px-8 py-6 text-black dark:text-white h-30" id="elerhetosegeim">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+      <div>
+        <p class="text-xl font-semibold">© 2026 Pintér Kitti Kíra Minden jog fenntartva.</p>
+       	<p class="hover:text-indigo-500">Impresszum | Adatkezelési nyilatkozat</p>
+      </div>
+      <div class="flex items-center justify-center gap-5 p-6">
+        <a href="https://www.facebook.com/profile.php?id=100073848204722" target="_blank" class="h-8 w-8 hover:scale-105 transition-transform duration-500">
+        	<img src="images/Facebook_Logo_Secondary.png">
+        </a>
+        <a href="https://www.linkedin.com/in/kitti-kíra-pintér-3914362b0" target="_blank" class="h-8 w-8 hover:scale-105 transition-transform duration-500">
+        	<img src="images/InBug-White.png">
+        </a>
+        <a href="https://github.com/Pinkitt" target="_blank" class="hover:text-indigo-500 hover:transition">
+        	<img src="images/GitHub_Invertocat_White.png" class="h-8 w-8 hover:scale-105 transition-transform duration-500">
+        </a>
+        <a href="mailto:pintkitt66@gmail.com" target="_blank" class="h-8 w-8 hover:scale-105 transition-transform duration-500">
+        	<img src="images/gmail.png">
+        </a>
+        <a href="tel:+06205397013" target="_blank" class="h-8 w-8 hover:scale-105 transition-transform duration-500 invert">
+        	<img src="images/phone.png">
+        </a>        
+        <a href="https://maps.app.goo.gl/8sThi3jM6E5DqXsD7" target="_blank" class="h-8 w-8 hover:scale-105 transition-transform duration-500 invert">
+        	<img src="images/map.png">
+        </a>
+      </div>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
